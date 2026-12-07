@@ -1,0 +1,15 @@
+.git
+.github
+**/node_modules
+**/dist
+**/.cache
+game/public/assets
+game/android
+game/ios
+game/desktop
+game/release
+editor
+screenshots
+docs
+*.tar
+*.apk
