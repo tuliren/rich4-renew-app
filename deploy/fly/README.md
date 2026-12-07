@@ -15,7 +15,7 @@ Serves the Vite build of `game/` with nginx on Fly.io, for personal use.
 
 ## Deploy
 
-Pushing to `master` runs `.github/workflows/fly-deploy.yml` (needs the repo secret `FLY_API_TOKEN`, a deploy token from
+Pushing to `main` runs `.github/workflows/fly-deploy.yml` (needs the repo secret `FLY_API_TOKEN`, a deploy token from
 `fly tokens create deploy -a rich4-renew`). By hand:
 
 ```bash
